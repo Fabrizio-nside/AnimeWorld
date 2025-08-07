@@ -24,7 +24,7 @@ section {
 
 /* Encabezado con superposición oscura si usas imagen */
 header {
-  background: url("../foto/logo.jpg");
+  background: linear-gradient(to bottom right, #2424db, #2252b9);
   position: relative;
   display: flex;
   justify-content: center;
