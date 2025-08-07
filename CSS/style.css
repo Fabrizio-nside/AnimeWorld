@@ -1,0 +1,91 @@
+/* Fondo general con un degradado y textura */
+body {
+  background: linear-gradient(to bottom right, #f0f0ff, #dcdcff);
+  background-attachment: fixed;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Ajuste de imágenes en tarjetas o secciones */
+img.img-fixed {
+  width: 100%;
+  height: 250px; /* mismo alto para todas */
+  object-fit: cover; /* recorta sin deformar */
+  object-position: center;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Ajuste de sección de servicios */
+section {
+  margin-bottom: 50px;
+}
+
+/* Encabezado con superposición oscura si usas imagen */
+header {
+  background: url("../foto/logo.jpg");
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  color: white;
+  text-shadow: 2px 2px 4px #000;
+ 
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.5); /* oscurecer fondo */
+  z-index: 0;
+}
+
+header div {
+  position: relative;
+  z-index: 1;
+}
+
+/* Botón principal */
+.btn-primary {
+  background-color: #ff3c68;
+  border-color: #ff3c68;
+}
+
+.btn-primary:hover {
+  background-color: #ff1f53;
+}
+
+/* Media Queries: ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+  header {
+    height: 250px;
+    text-align: center;
+  }
+
+  img {
+    height: 180px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .navbar-nav {
+    text-align: center;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 10px 0;
+  }
+}
